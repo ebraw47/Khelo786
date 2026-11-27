@@ -11,9 +11,10 @@ import { BRAND_NAME, LOGO_PATH, SITE_URL, SUPPORT_EMAIL, FACEBOOK_URL } from "@/
 
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
+  weight: ["400", "600", "700"],
   display: "swap",
   variable: "--font-poppins",
+  preload: true,
 });
 
 export const viewport: Viewport = {
@@ -66,7 +67,6 @@ export const metadata: Metadata = {
       { url: '/favicon-32x32.png', type: 'image/png', sizes: '32x32' },
       { url: '/icon-192.png', type: 'image/png', sizes: '192x192' },
       { url: '/icon-512.png', type: 'image/png', sizes: '512x512' },
-      { url: LOGO_PATH, type: 'image/webp', sizes: '512x512' },
     ],
     apple: [
       { url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },

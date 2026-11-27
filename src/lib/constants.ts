@@ -18,5 +18,5 @@ export const FACEBOOK_URL =
 export const APP_VERSION = 'Latest 2026';
 export const APP_SIZE = '~12MB';
 export const APP_OS = 'Android 5.0+';
-export const LOGO_PATH = '/khelo786-game-logo-hero.png';
+export const LOGO_PATH = '/khelo786-game-logo-hero.webp';
 export const HEADER_LOGO_PATH = '/Khelo786-gaME-HEADER-LOGO.webp';

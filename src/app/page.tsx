@@ -4,6 +4,7 @@ import Link from 'next/link';
 import DownloadButton from '@/components/DownloadButton';
 import FaqList from '@/components/FaqList';
 import ScreenshotGallery from '@/components/ScreenshotGallery';
+import PromoVideo from '@/components/PromoVideo';
 import {
   APP_OS,
   APP_SIZE,
@@ -250,16 +251,17 @@ export default function HomePage() {
               <p className="text-sm text-gray-500 mt-4">*Available for Android devices</p>
             </div>
             <div className="flex-shrink-0">
-              <div className="relative w-[300px] h-[300px] md:w-[380px] md:h-[380px]">
+              <div className="relative w-[260px] h-[260px] md:w-[340px] md:h-[340px]">
                 <Image
-                  src="/khelo786-game-logo-hero.png"
+                  src={LOGO_PATH}
                   alt="Khelo786 Official Logo — khelo786apk.com.pk"
-                  width={870}
-                  height={870}
+                  width={640}
+                  height={640}
                   className="object-contain w-full h-full drop-shadow-[0_18px_40px_rgba(0,0,0,0.45)]"
                   priority
                   fetchPriority="high"
-                  unoptimized
+                  sizes="(max-width: 768px) 260px, 340px"
+                  quality={80}
                 />
               </div>
             </div>
@@ -267,30 +269,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Promo video */}
-      <section className="py-12 md:py-16 px-4 bg-secondary/30">
-        <div className="container mx-auto max-w-5xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-4">
-            Watch Khelo786 in Action
-          </h2>
-          <p className="text-gray-300 text-center mb-8 max-w-xl mx-auto">
-            See the lobby, bonuses, and wallet flow before you download.
-          </p>
-          <div className="flex justify-center">
-            <div className="inline-block rounded-2xl overflow-hidden border border-gray-800 bg-black shadow-[0_20px_60px_rgba(0,0,0,0.45)]">
-              <video
-                className="block max-w-full h-auto max-h-[70vh] w-auto mx-auto object-contain"
-                controls
-                playsInline
-                preload="metadata"
-              >
-                <source src="/khelo786-promo.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-            </div>
-          </div>
-        </div>
-      </section>
+      <PromoVideo />
 
       {/* App info */}
       <section className="py-10 px-4 bg-secondary/40">

@@ -4,63 +4,9 @@ export async function GET() {
   const baseUrl = 'https://khelo786apk.com.pk';
 
   const robotsTxt = `# robots.txt for khelo786apk.com.pk
-
 User-agent: *
 Allow: /
 Disallow: /api/
-Disallow: /admin/
-
-Allow: /download-khelo786
-Allow: /deposit-money-in-khelo786
-Allow: /withdraw-money-from-khelo786
-Allow: /khelo786-for-pc
-Allow: /about-us
-Allow: /blog
-Allow: /contact-us
-Allow: /privacy
-Allow: /disclaimer
-
-User-agent: GPTBot
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: meta-externalagent
-Disallow: /
-
-User-agent: Amazonbot
-Disallow: /
-
-User-agent: Applebot-Extended
-Disallow: /
-
-User-agent: Bytespider
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: PerplexityBot
-Disallow: /
-
-User-agent: cohere-ai
-Disallow: /
-
-User-agent: Googlebot
-Allow: /
-
-User-agent: Googlebot-Image
-Allow: /
-
-User-agent: Googlebot-Mobile
-Allow: /
-
-User-agent: Bingbot
-Allow: /
 
 Sitemap: ${baseUrl}/sitemap-index.xml
 Sitemap: ${baseUrl}/sitemap.xml
