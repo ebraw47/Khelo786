@@ -4,7 +4,6 @@ import Link from 'next/link';
 import DownloadButton from '@/components/DownloadButton';
 import FaqList from '@/components/FaqList';
 import ScreenshotGallery from '@/components/ScreenshotGallery';
-import PromoVideo from '@/components/PromoVideo';
 import {
   APP_OS,
   APP_SIZE,
@@ -284,8 +283,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      <PromoVideo />
 
       {/* App info */}
       <section className="py-10 px-4 bg-secondary/40">
