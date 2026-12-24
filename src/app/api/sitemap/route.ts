@@ -52,6 +52,32 @@ export async function GET() {
         },
       ],
     },
+    {
+      url: '/register',
+      lastMod: now,
+      changeFreq: 'weekly',
+      priority: 0.9,
+      images: [
+        {
+          loc: '/khelo786-game-register.webp',
+          title: 'Khelo786 Register',
+          caption: 'Khelo786 register screen with OTP',
+        },
+      ],
+    },
+    {
+      url: '/login',
+      lastMod: now,
+      changeFreq: 'weekly',
+      priority: 0.9,
+      images: [
+        {
+          loc: '/KHELO786-GAME-LOGIN.webp',
+          title: 'Khelo786 Login',
+          caption: 'Khelo786 login screen',
+        },
+      ],
+    },
     { url: '/deposit-money-in-khelo786', lastMod: now, changeFreq: 'weekly', priority: 0.9 },
     { url: '/withdraw-money-from-khelo786', lastMod: now, changeFreq: 'weekly', priority: 0.9 },
     {

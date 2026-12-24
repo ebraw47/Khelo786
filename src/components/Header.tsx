@@ -23,29 +23,35 @@ export default function Header() {
           </div>
         </Link>
 
-        <nav className="hidden md:flex space-x-8">
-          <Link href="/" className="text-white hover:text-accent font-medium transition-colors">
+        <nav className="hidden lg:flex items-center gap-x-3 xl:gap-x-4 text-sm">
+          <Link href="/" className="text-white hover:text-accent font-medium transition-colors whitespace-nowrap">
             Home
           </Link>
-          <Link href="/download-khelo786" className="text-white hover:text-accent font-medium transition-colors">
+          <Link href="/download-khelo786" className="text-white hover:text-accent font-medium transition-colors whitespace-nowrap">
             Download
           </Link>
-          <Link href="/deposit-money-in-khelo786" className="text-white hover:text-accent font-medium transition-colors">
+          <Link href="/register" className="text-white hover:text-accent font-medium transition-colors whitespace-nowrap">
+            Register
+          </Link>
+          <Link href="/login" className="text-white hover:text-accent font-medium transition-colors whitespace-nowrap">
+            Login
+          </Link>
+          <Link href="/deposit-money-in-khelo786" className="text-white hover:text-accent font-medium transition-colors whitespace-nowrap">
             Deposit
           </Link>
-          <Link href="/withdraw-money-from-khelo786" className="text-white hover:text-accent font-medium transition-colors">
+          <Link href="/withdraw-money-from-khelo786" className="text-white hover:text-accent font-medium transition-colors whitespace-nowrap">
             Withdraw
           </Link>
-          <Link href="/khelo786-for-pc" className="text-white hover:text-accent font-medium transition-colors">
+          <Link href="/khelo786-for-pc" className="text-white hover:text-accent font-medium transition-colors whitespace-nowrap">
             PC Version
           </Link>
-          <Link href="/about-us" className="text-white hover:text-accent font-medium transition-colors">
+          <Link href="/about-us" className="text-white hover:text-accent font-medium transition-colors whitespace-nowrap">
             About Us
           </Link>
-          <Link href="/blog" className="text-white hover:text-accent font-medium transition-colors">
+          <Link href="/blog" className="text-white hover:text-accent font-medium transition-colors whitespace-nowrap">
             Blog
           </Link>
-          <Link href="/contact-us" className="text-white hover:text-accent font-medium transition-colors">
+          <Link href="/contact-us" className="text-white hover:text-accent font-medium transition-colors whitespace-nowrap">
             Contact Us
           </Link>
         </nav>

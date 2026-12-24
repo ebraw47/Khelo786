@@ -12,6 +12,7 @@ const nextConfig: NextConfig = {
     removeConsole: process.env.NODE_ENV === "production",
   },
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
@@ -28,6 +29,9 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       // Legacy PK365 → Khelo786
+      { source: "/download", destination: "/download-khelo786", permanent: true },
+      { source: "/khelo786-register", destination: "/register", permanent: true },
+      { source: "/khelo786-login", destination: "/login", permanent: true },
       { source: "/download-pk365", destination: "/download-khelo786", permanent: true },
       { source: "/deposit-money-in-pk365", destination: "/deposit-money-in-khelo786", permanent: true },
       { source: "/withdraw-money-from-pk365", destination: "/withdraw-money-from-khelo786", permanent: true },

@@ -7,15 +7,14 @@ import DownloadButton from '@/components/DownloadButton';
 
 export const metadata: Metadata = {
   title: 'Khelo786 for PC Download Latest Version Free 2026',
-  description: 'Download Khelo786 for PC using Android Emulator. Play Teen Patti, Rummy, Dragon Tiger on bigger screen. Better performance and smooth gameplay on Windows.',
+  description: 'Download Khelo786 for PC using an Android emulator. Run the official APK on a bigger screen with smoother play on Windows.',
   keywords: [
     'Khelo786 for PC',
     'Khelo786 PC download',
     'Khelo786 Windows',
-    'Teen Patti PC',
-    'Card games for PC',
+    'Khelo786 emulator',
     'BlueStacks Khelo786',
-    'Android Emulator card games'
+    'Android Emulator Khelo786'
   ],
   robots: {
     index: true,
@@ -74,7 +73,7 @@ export default function CardRummyForPCPage() {
       "applicationCategory": "GameApplication"
     },
     "articleSection": "Gaming",
-    "keywords": "Khelo786 for PC, Khelo786 PC download, BlueStacks, Android Emulator, Teen Patti PC",
+    "keywords": "Khelo786 for PC, Khelo786 PC download, BlueStacks, Android Emulator",
     "inLanguage": "en-US"
   };
 
@@ -98,7 +97,7 @@ export default function CardRummyForPCPage() {
             Free 2026
           </h2>
           <p className="text-lg text-gray-300 leading-relaxed max-w-4xl mx-auto">
-            The <Link href="/" className="text-accent hover:underline font-semibold">Khelo786</Link> app is a popular platform where you can enjoy playing card games anytime. <a href={DOWNLOAD_APP_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download Khelo786</a> to get started on mobile, or follow this guide to play on PC. The games offer a wide range of games like Classic Teen Patti, Andar Bahar, Dragon Tiger, Rummy, poker, and other mini games you can play to earn real cash. The game also provides daily bonuses to boost your balance.
+            The <Link href="/" className="text-accent hover:underline font-semibold">Khelo786</Link> app is a Pakistan-focused gaming lobby for Android. <a href={DOWNLOAD_APP_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download Khelo786</a> on mobile, or follow this guide to run the same APK on PC with an emulator. The lobby can include cards, slots, crash titles, fishing games, and sports markets. Daily bonuses may appear in Activity when the current version offers them.
           </p>
         </div>
 
@@ -213,7 +212,7 @@ export default function CardRummyForPCPage() {
           <div className="space-y-4">
             <div className="bg-[#0a1614] rounded-lg p-6 border-l-4 border-[#FFA500]">
               <h3 className="text-lg font-bold text-white mb-2">Step 1:</h3>
-              <p className="text-gray-300">First, find the official website of Khelo786, like <Link href="/" className="text-[#0ea5e9] hover:underline">www.khelo786apk.com.pk</Link>.</p>
+              <p className="text-gray-300">First, open the official website: <Link href="/" className="text-[#0ea5e9] hover:underline">khelo786apk.com.pk</Link>.</p>
             </div>
 
             <div className="bg-[#0a1614] rounded-lg p-6 border-l-4 border-[#4ade80]">
@@ -263,7 +262,7 @@ export default function CardRummyForPCPage() {
 
             <div className="bg-[#0a1614] p-6 rounded-lg">
               <h3 className="text-xl font-bold text-white mb-3">🎯 Nox Player</h3>
-              <p className="text-gray-300">Easy installation and good compatibility with card games.</p>
+              <p className="text-gray-300">Easy installation and good compatibility with Android APKs.</p>
             </div>
           </div>
         </div>

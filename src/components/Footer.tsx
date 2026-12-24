@@ -45,6 +45,16 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/register" className="text-gray-300 hover:text-accent transition-colors">
+                  Register
+                </Link>
+              </li>
+              <li>
+                <Link href="/login" className="text-gray-300 hover:text-accent transition-colors">
+                  Login
+                </Link>
+              </li>
+              <li>
                 <Link href="/khelo786-for-pc" className="text-gray-300 hover:text-accent transition-colors">
                   PC Version
                 </Link>
@@ -70,6 +80,16 @@ export default function Footer() {
           <div>
             <h3 className="text-lg font-semibold mb-4 text-accent">Resources</h3>
             <ul className="space-y-2 text-sm">
+              <li>
+                <Link href="/register" className="text-gray-300 hover:text-accent transition-colors">
+                  Register Guide
+                </Link>
+              </li>
+              <li>
+                <Link href="/login" className="text-gray-300 hover:text-accent transition-colors">
+                  Login Guide
+                </Link>
+              </li>
               <li>
                 <Link href="/deposit-money-in-khelo786" className="text-gray-300 hover:text-accent transition-colors">
                   Deposit Guide

@@ -58,7 +58,7 @@ export default function Disclaimer() {
               {/* Main Disclaimer Content */}
               <div className="space-y-6 text-gray-300">
                 <p className="text-lg leading-relaxed">
-                  The information provided on this blog (<a href="https://www.khelo786apk.com.pk" className="text-accent hover:text-accent font-semibold" target="_blank" rel="noopener noreferrer">www.khelo786apk.com.pk</a>) about <Link href="/" className="text-accent hover:underline font-semibold">Khelo786</Link> is for <strong>general informational and entertainment purposes only</strong>. We do not host, promote, or encourage any form of gambling or betting activities.
+                  The information provided on this website (<Link href="/" className="text-accent hover:underline font-semibold">khelo786apk.com.pk</Link>) about <Link href="/" className="text-accent hover:underline font-semibold">Khelo786</Link> is for <strong>general informational and entertainment purposes only</strong>. This site is an independent guide and does not operate the Khelo786 gaming platform.
                 </p>
 
                 <div className="bg-[#0a1614] rounded-xl p-6 border border-accent">
@@ -66,7 +66,7 @@ export default function Disclaimer() {
                   <ul className="space-y-3 text-gray-300">
                     <li className="flex items-start">
                       <span className="text-accent mr-2 font-bold">•</span>
-                      <span>Khelo786 is a card game that may involve <strong>real money</strong> when played on certain platforms.</span>
+                      <span>Khelo786 is a real-money gaming app that may involve <strong>financial risk</strong>. Play only if you are 18 or older.</span>
                     </li>
                     <li className="flex items-start">
                       <span className="text-accent mr-2 font-bold">•</span>

@@ -159,4 +159,20 @@
       <image:caption>Khelo786 Pakistan APK — twitter card</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://khelo786apk.com.pk/register</loc>
+    <image:image>
+      <image:loc>https://khelo786apk.com.pk/khelo786-game-register.webp</image:loc>
+      <image:title>Khelo786 Register</image:title>
+      <image:caption>Khelo786 register screen with OTP</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://khelo786apk.com.pk/login</loc>
+    <image:image>
+      <image:loc>https://khelo786apk.com.pk/KHELO786-GAME-LOGIN.webp</image:loc>
+      <image:title>Khelo786 Login</image:title>
+      <image:caption>Khelo786 login screen</image:caption>
+    </image:image>
+  </url>
 </urlset>

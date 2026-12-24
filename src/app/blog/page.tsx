@@ -52,7 +52,7 @@ const posts = [
     slug: 'khelo786-app-review-2026',
     title: 'Khelo786 App Review 2026',
     description:
-      'Complete honest review: features, Teen Patti/slots/sports, JazzCash & EasyPaisa, pros, cons, and payout notes.',
+      'Complete honest review: lobby features, slots and sports-style markets, JazzCash & EasyPaisa, pros, cons, and payout notes.',
     readTime: '18 min read',
     featured: true,
   },

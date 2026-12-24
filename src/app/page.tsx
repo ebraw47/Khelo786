@@ -16,16 +16,20 @@ import {
   SUPPORT_EMAIL,
 } from '@/lib/constants';
 
+const HOME_TITLE = 'Khelo786 APK Download Pakistan 2026';
+const HOME_DESCRIPTION =
+  'Khelo786 APK download for Pakistan: official Android install, register and login steps, casino lobby, VIP rewards, and JazzCash & EasyPaisa wallets.';
+
 export const metadata: Metadata = {
-  title: 'Khelo786 Pakistan Free Download Official APK 2026',
-  description:
-    'Download Khelo786 APK for Pakistan. Casino games, VIP & attendance rewards, JazzCash & EasyPaisa deposits and withdrawals. Official guide 2026.',
+  title: { absolute: HOME_TITLE },
+  description: HOME_DESCRIPTION,
   keywords: [
     'Khelo786',
     'Khelo786 APK',
     'Khelo786 download',
     'Khelo786 Pakistan',
     'Khelo786 game',
+    'Khelo786 register',
     'Khelo786 login',
     'Khelo786 JazzCash',
     'Khelo786 EasyPaisa',
@@ -34,9 +38,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: SITE_URL },
   openGraph: {
-    title: 'Khelo786 Pakistan Free Download Official APK 2026',
-    description:
-      "Pakistan's Khelo786 gaming APK — casino games, VIP rewards, JazzCash & EasyPaisa.",
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
     url: SITE_URL,
     siteName: BRAND_NAME,
     locale: 'en_US',
@@ -46,14 +49,14 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/feature/og-image.webp`,
         width: 512,
         height: 512,
-        alt: 'Khelo786 - Official Gaming APK Pakistan',
+        alt: 'Khelo786 APK Download Pakistan',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Khelo786 Pakistan Free Download Official APK 2026',
-    description: 'Download Khelo786 APK — casino games, VIP rewards, JazzCash & EasyPaisa.',
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
     images: [`${SITE_URL}/feature/og-image.webp`],
   },
 };
@@ -65,7 +68,7 @@ const appInfo = [
   { label: 'Latest Version', value: APP_VERSION },
   { label: 'Required OS', value: APP_OS },
   { label: 'Update', value: '2026' },
-  { label: 'Downloads', value: '700K+' },
+  { label: 'Players', value: '18+ only' },
   { label: 'Language', value: 'English, Urdu' },
   { label: 'Payments', value: 'JazzCash, EasyPaisa' },
   { label: 'Price', value: 'Free' },
@@ -114,7 +117,15 @@ const features = [
 const faqs = [
   {
     q: 'Is Khelo786 free to download?',
-    a: `Yes. The APK is free from ${SITE_DOMAIN}. Always use the official download button so you avoid modified or fake copies.`,
+    a: `Yes. The APK is free from ${SITE_DOMAIN}. Always use the official download button so you avoid modified or fake copies. Full install steps are on the download page.`,
+  },
+  {
+    q: 'How do I register a Khelo786 account?',
+    a: 'Install the official APK, open Register, enter a Pakistani mobile number, confirm the OTP, and set a password you do not reuse elsewhere. See the Khelo786 register guide for the full flow.',
+  },
+  {
+    q: 'How do I log in to Khelo786?',
+    a: 'Open the app, choose Login, enter the same mobile number used at registration, and type your password. Reset access only from the in-app forgot-password screen. See the Khelo786 login guide.',
   },
   {
     q: 'Which games can I play on Khelo786?',
@@ -181,12 +192,6 @@ export default function HomePage() {
         operatingSystem: APP_OS,
         applicationCategory: 'GameApplication',
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'PKR' },
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: '4.5',
-          ratingCount: '700000',
-          bestRating: '5',
-        },
         downloadUrl: `${SITE_URL}/download-khelo786`,
         softwareVersion: APP_VERSION,
         fileSize: APP_SIZE,
@@ -223,23 +228,34 @@ export default function HomePage() {
         <div className="container mx-auto relative">
           <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
             <div className="flex-1 text-center lg:text-left">
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white mb-4 tracking-tight">
-                Khelo786
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-4 tracking-tight">
+                Khelo786 APK Download Pakistan 2026
               </h1>
               <p className="text-xl md:text-2xl font-semibold mb-6 text-[#FFA500]">
-                Pakistan&apos;s Real-Money Gaming APK 2026
+                Official Android install, register, and login guide
               </p>
               <p className="text-lg text-gray-300 leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
                 Casino games, VIP rewards, attendance bonuses, and JazzCash &amp; EasyPaisa wallets —
                 download the official Khelo786 APK only from the button below.
               </p>
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-center lg:items-start justify-center lg:justify-start mb-8">
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-center lg:items-start justify-center lg:justify-start mb-4">
                 <DownloadButton size="lg" label="DOWNLOAD KHELO786" />
               </div>
+              <p className="text-sm text-gray-400 mb-8">
+                New here? Follow{' '}
+                <Link href="/register" className="text-accent hover:underline font-semibold">
+                  Khelo786 register
+                </Link>{' '}
+                or{' '}
+                <Link href="/login" className="text-accent hover:underline font-semibold">
+                  Khelo786 login
+                </Link>
+                .
+              </p>
               <div className="grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
                 {[
-                  { n: '700K+', l: 'Downloads' },
                   { n: APP_SIZE, l: 'App Size' },
+                  { n: APP_OS, l: 'Android' },
                   { n: '18+', l: 'Players Only' },
                 ].map((s) => (
                   <div key={s.l} className="text-center lg:text-left">
@@ -351,9 +367,9 @@ export default function HomePage() {
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">How to Start with Khelo786</h2>
           <ol className="space-y-4">
             {[
-              `Open ${SITE_DOMAIN} and tap Download for the official APK / register link.`,
+              `Open ${SITE_DOMAIN} and tap Download, or read the download Khelo786 APK guide first.`,
               'Allow install from that source if Android asks, open the APK, and finish setup.',
-              'Launch Khelo786 and register with your mobile number (OTP) or log in.',
+              'Launch Khelo786, register with OTP, or log in with the same mobile number.',
               'Open Activity / Bonus to claim welcome, attendance, or download rewards shown.',
               'Optional: deposit via JazzCash or EasyPaisa, then pick a game from the lobby.',
               'Play responsibly (18+) and withdraw only when turnover and wallet rules are met.',
@@ -366,9 +382,20 @@ export default function HomePage() {
               </li>
             ))}
           </ol>
-          <div className="mt-8 text-center">
+          <div className="mt-8 flex flex-col sm:flex-row gap-3 items-center justify-center">
             <DownloadButton size="lg" label="DOWNLOAD KHELO786 NOW" />
           </div>
+          <p className="mt-6 text-center text-gray-300">
+            After install, use the{' '}
+            <Link href="/register" className="text-accent hover:underline font-semibold">
+              Khelo786 register guide
+            </Link>{' '}
+            or the{' '}
+            <Link href="/login" className="text-accent hover:underline font-semibold">
+              Khelo786 login guide
+            </Link>
+            .
+          </p>
         </div>
       </section>
 

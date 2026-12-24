@@ -22,8 +22,8 @@ export const metadata: Metadata = {
     canonical: "https://khelo786apk.com.pk/about-us",
   },
   openGraph: {
-    title: 'About Khelo786 - Pakistan\'s Premier Card Gaming Platform',
-    description: 'Learn about Khelo786, our history, mission, and vision for creating the best card gaming platform in Pakistan with real cash rewards.',
+    title: 'About Khelo786 - Pakistan Gaming APK Guide',
+    description: 'Learn about Khelo786 on khelo786apk.com.pk — casino games, VIP rewards, JazzCash & EasyPaisa guides for Pakistani players.',
     url: "https://khelo786apk.com.pk/about-us",
     siteName: "Khelo786",
     locale: "en_US",
@@ -33,14 +33,14 @@ export const metadata: Metadata = {
         url: "https://khelo786apk.com.pk/KHELO786-GAME-HERO-LOGO.webp",
         width: 1200,
         height: 630,
-        alt: "About Khelo786 - Premier Card Gaming Platform",
+        alt: "About Khelo786 Pakistan gaming APK guide",
       }
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: 'About Khelo786 - Pakistan\'s Premier Card Gaming Platform',
-    description: 'Learn about Khelo786, our history, mission, and vision for creating the best card gaming platform in Pakistan with real cash rewards.',
+    title: 'About Khelo786 - Pakistan Gaming APK Guide',
+    description: 'Learn about Khelo786 on khelo786apk.com.pk — casino games, VIP rewards, JazzCash & EasyPaisa guides for Pakistani players.',
     images: ["https://khelo786apk.com.pk/KHELO786-GAME-HERO-LOGO.webp"],
   },
 };
@@ -52,7 +52,7 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto">
           {/* Hero Section */}
           <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">About Us</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">About Khelo786</h1>
           </div>
           
           {/* Main Content */}
@@ -76,10 +76,10 @@ export default function AboutPage() {
               <div className="w-full md:w-2/3 md:pl-4">
                 <div className="prose prose-lg max-w-none">
                   <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                    Welcome to <a href="https://www.khelo786apk.com.pk/" className="text-accent hover:text-accent font-semibold" target="_blank" rel="noopener noreferrer">www.khelo786apk.com.pk</a>, a trusted platform to provide the latest information about <Link href="/" className="text-accent hover:underline font-semibold">Khelo786</Link>. This is one of the most popular online casino games in Pakistan, having <span className="font-bold text-accent">100K+ users</span>. <a href={DOWNLOAD_APP_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download Khelo786</a> now to join thousands of players earning real cash rewards.
+                    Welcome to <Link href="/" className="text-accent hover:underline font-semibold">khelo786apk.com.pk</Link>, the official guide for <Link href="/" className="text-accent hover:underline font-semibold">Khelo786</Link> players in Pakistan. This site explains how to download the Android APK, register, log in, deposit, and withdraw with JazzCash or EasyPaisa. <a href={DOWNLOAD_APP_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download Khelo786</a> only from the official button, and play only if you are 18 or older.
                   </p>
                   <p className="text-lg text-gray-300 leading-relaxed">
-                    Hundreds of people are playing these wonderful games and earning a handsome amount on a daily or weekly basis.
+                    Khelo786 is a real-money gaming app. Wins are never guaranteed, bonuses have wagering rules, and you should treat play as entertainment with a budget you can afford to lose.
                   </p>
                 </div>
               </div>
@@ -123,7 +123,7 @@ export default function AboutPage() {
               "alternateName": "Khelo786",
               "url": "https://khelo786apk.com.pk",
               "logo": "https://khelo786apk.com.pk/KHELO786-GAME-HERO-LOGO.webp",
-              "description": "Khelo786 is Pakistan's premier Teen Patti gaming platform with real cash rewards.",
+              "description": "Khelo786 is a Pakistan-focused gaming APK guide covering download, register, login, deposits, and withdrawals.",
               "foundingDate": "2024",
               "foundingLocation": {
                 "@type": "Country",
@@ -139,12 +139,12 @@ export default function AboutPage() {
             },
             "about": {
               "@type": "Thing",
-              "name": "Card Gaming Platform",
-              "description": "Online card gaming platform with real cash rewards serving Pakistani users"
+              "name": "Khelo786 gaming APK",
+              "description": "Android gaming app guide for Pakistani players covering casino-style games and local wallets"
             },
             "mainEntityOfPage": {
               "@type": "WebPage",
-              "@id": "https://khelo786apk.com.pk/about"
+              "@id": "https://khelo786apk.com.pk/about-us"
             }
           })
         }}

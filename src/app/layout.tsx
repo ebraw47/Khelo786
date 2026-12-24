@@ -30,7 +30,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Khelo786 Pakistan Free Download Official APK 2026",
+    default: "Khelo786 APK Download Pakistan 2026",
     template: "%s | Khelo786"
   },
   description: "Khelo786 2026 — Download Khelo786 APK for Android. Casino games, VIP rewards, JazzCash & EasyPaisa deposits and withdrawals in Pakistan.",
@@ -80,7 +80,7 @@ export const metadata: Metadata = {
     canonical: SITE_URL,
   },
   openGraph: {
-    title: "Khelo786 Pakistan Free Download Official APK 2026",
+    title: "Khelo786 APK Download Pakistan 2026",
     description: "Download Khelo786 APK. Play casino games, claim VIP & attendance rewards, deposit via JazzCash & EasyPaisa.",
     url: SITE_URL,
     siteName: BRAND_NAME,
@@ -103,7 +103,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Khelo786 Pakistan Free Download Official APK 2026",
+    title: "Khelo786 APK Download Pakistan 2026",
     description: "Download Khelo786 APK. Casino games, VIP rewards, JazzCash & EasyPaisa.",
     creator: "@khelo786",
     images: [
